@@ -1,8 +1,7 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Name:** |BHARATHWAJ P | **Reg. No.:** |212225240024 |
+
 
 ---
 
@@ -48,10 +47,12 @@ In practice, a small residual voltage is observed at the null position due to ca
 ## CIRCUIT DIAGRAM
 
 *[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1136" height="846" alt="image" src="https://github.com/user-attachments/assets/681b2d78-1f4d-491d-856b-46e9bbf6adb9" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
 ## SIMULATION USING VIRTUAL LAB
+<img width="1136" height="846" alt="image" src="https://github.com/user-attachments/assets/9b7bd9c4-261d-449a-9ca5-75c3a075880e" />
 
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
@@ -71,35 +72,10 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
-### A. Positive displacement of core
+### A. Positive 
+<img width="1136" height="846" alt="image" src="https://github.com/user-attachments/assets/f0f0d6f0-49d8-4f63-9dbc-806d0e44559f" />
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
 
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
 
 ## FORMULA
 
